@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Retired on 2026-12-25.** This fork is archived and its worker `opensensor-auth` no longer answers. Sign in for the OpenSensor CMS pages moves to [walkthru-earth/sveltia-cms-auth](https://github.com/walkthru-earth/sveltia-cms-auth). Do not deploy this code for a new site. For a maintained proxy see the upstream project, [sterlingwes/decap-proxy](https://github.com/sterlingwes/decap-proxy).
+
 # decap-proxy
 
 A Cloudflare Worker Github OAuth proxy for [Decap CMS](https://github.com/decaporg/decap-cms). This allows for deploying Decap without the Netlify Identity or Git Gateway services required to handle Github authentication so that the CMS client can make Github API calls.
